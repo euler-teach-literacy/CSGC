@@ -1,0 +1,87 @@
+body { 
+    background-color:(92, 221, 240);
+    background-image: url(bg1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+.title1{
+    transition: 200ms;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+.title1:hover{
+    transition: 200ms;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 20px;
+    color: aqua;
+}
+
+.main_container{
+    display: flex;
+}
+.content{
+    font-size: larger;
+    color: white;
+    margin-left: 130px;
+    padding: 10px;
+    margin-right: 160px;
+}
+
+.ad{
+    border: 1px, white, solid;
+    border-radius: 12px;
+    color: rgb(137, 249, 112);
+    position:fixed;
+    margin: 10px;
+
+    right: 0;
+    top: 10%; 
+    transform: translateY(-50%); 
+    width: 9%;
+    height: 9%;
+    z-index: 1000;
+
+    background-color: white;
+    transition: 0.3s;
+}
+.small_font{
+    color: black;
+    font-size: x-small;
+    text-align: center;
+}
+
+.flex-container1 {
+    display: flex;
+    gap: 10%;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.flex-item {
+    border: 2px solid black;
+    border-radius: 12px;
+    flex: 1; 
+    min-width: 1; 
+    padding: 30px;
+    font-size: large;
+    text-align: center;
+}
+
+#flex_resources {
+    transition:200ms;
+    color:white;
+}
+#flex_resources:hover {
+    transition:200ms;
+    color:aqua;
+}
+
+.claim {
+    text-align: center;
+}
