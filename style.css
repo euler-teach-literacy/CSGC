@@ -1,4 +1,3 @@
-
 * {
     box-sizing: border-box;
 }
@@ -13,6 +12,9 @@ body {
     background-attachment: fixed;
 }
 
+
+/* ===== Title ===== */
+
 .title1 {
     font-family: 'Segoe UI', Tahoma, sans-serif;
     text-align: center;
@@ -24,6 +26,9 @@ body {
     color: aqua;
 }
 
+
+/* ===== Main Content ===== */
+
 .main_container {
     display: flex;
     justify-content: center;
@@ -34,6 +39,9 @@ body {
     color: white;
     padding: 1%;
 }
+
+
+/* ===== Advertisement ===== */
 
 .ad {
     border: 1px solid white;
@@ -58,11 +66,17 @@ body {
     text-align: center;
 }
 
+
+/* ===== Disclaimer ===== */
+
 .claim {
     text-align: center;
     color: white;
     margin: 3% 0;
 }
+
+
+/* ===== Flexbox ===== */
 
 .flex-container1 {
     display: flex;
@@ -99,13 +113,25 @@ body {
     color: aqua;
     background-color: rgba(255, 255, 255, 0.15);
 }
-
 .credits {
     text-align: center;
     color: white;
     margin-top: 5%;
 }
- /*mobile small screen */
+
+.switchlang {
+    transition: 200ms;
+    color: rgb(255, 255, 255);
+    position: fixed;
+    left: 3%;
+    top: 1%;
+}
+.medium_font{
+    font-size: large;
+    text-align: center;
+}
+/* Mobile Layout*/
+
 @media (max-width: 600px) {
 
     .title1 {
@@ -132,14 +158,20 @@ body {
     }
 
     .ad {
+        color: black;
         position: static;
-        width: 80%;
-        min-height: auto;
-        margin: 5% auto;
+        width: 100%;
     }
 
     .small_font {
         font-size: small;
     }
-
+    .switchlang {
+        transition: 200ms;
+        color: rgb(0, 0, 0);
+        position: fixed;
+        left: 3%;
+        top: 1%;
+    }
 }
+
